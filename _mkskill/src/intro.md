@@ -6,6 +6,8 @@ mkskill:
 
 # quevu-wire
 
+Shows and operates the panel of a program from another process on the same machine.
+
 A [quevu](https://github.com/pablo-botella/quevu) panel across a local
 connection, so the window can run in a process of its own: the
 application serves its panel, and a controller program gets back
